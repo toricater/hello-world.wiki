@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki!
+
+I think I have the basic idea of this. I'm going to create another just to see if I have it...
